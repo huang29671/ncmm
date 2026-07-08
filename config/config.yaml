@@ -4,11 +4,11 @@ version: 1.1.9
 # 顶级多账号管理
 accounts:
   # 音乐人主账号 Cookie 文件路径
-  main: "./cookie.json"
+  main: "/data/cookie.json"
   # 辅助刷播放量账号 Cookie 列表
   secondary:
-    - "./fan1.json"
-    - "./fan2.json"
+    - "/data/fan1.json"
+    - "/data/fan2.json"
 
 # log 日志模块配置
 log:
